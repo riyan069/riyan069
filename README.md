@@ -16,6 +16,9 @@
 - 💬 Ask me about **HTML, CSS, Java, Spring Boot, Swing, JavaScript, React, MySQL, PostgreSQL**
 - 📫 Reach me at **gmshahariyarriyan69@gmail.com**
 
+- I built <a href="https://diunotes.com/" target="_blank">
+  </a>
+
 ---
 
 ### 🚀 Tech Stack
