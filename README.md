@@ -1,183 +1,160 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- ─────────────────────────────── HEADER ─────────────────────────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:2c5364&text=G.M.%20Shahariyar%20Riyan&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Problem%20Solver%20%C2%B7%20ML%20Explorer&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:0d1117,100:161b22&text=G.%20M.%20Shahariyar%20Riyan&fontColor=e6edf3&fontSize=40&fontAlignY=42&desc=Full-Stack%20Engineer%20%E2%80%94%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20React&descAlignY=72&descSize=16&descColor=8b949e" alt="G. M. Shahariyar Riyan" width="100%" />
 
-<a href="https://github.com/riyan069">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=640&height=40&lines=Building+web+platforms+students+actually+use;Spring+Boot+%7C+React+%7C+PostgreSQL;Solving+problems+on+the+side%2C+shipping+all+day;From+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9+with+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=riyan069&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/badge/CSE-Daffodil%20International%20University-0ea5e9?style=flat-square&logo=academia&logoColor=white" alt="DIU" />
-<img src="https://img.shields.io/badge/Intern-CSE--Tech-22c55e?style=flat-square&logo=rocket&logoColor=white" alt="Intern" />
-<img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Collabs-f59e0b?style=flat-square&logo=upwork&logoColor=white" alt="Open to freelance" />
+<a href="https://gmriyan.me"><img src="https://img.shields.io/badge/gmriyan.me-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="Website" /></a>
+<a href="mailto:gmshahariyarriyan69@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
+<a href="https://diunotes.com"><img src="https://img.shields.io/badge/DIU%20Notes-0d1117?style=flat-square&logo=bookstack&logoColor=58a6ff" alt="DIU Notes" /></a>
+<a href="https://folio.gmriyan.me"><img src="https://img.shields.io/badge/Folio-0d1117?style=flat-square&logo=vercel&logoColor=58a6ff" alt="Folio" /></a>
+<img src="https://img.shields.io/badge/Comilla,%20Bangladesh-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff" alt="Location" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════ WHOAMI ═══════════════════════════ -->
+I build and run web products that real people depend on. My main project, **[DIU Notes](https://diunotes.com)**, serves **7,000+ university students** — I designed it, ship its releases, and keep its servers running out of my own pocket because students need it.
 
-## 🧬 `whoami`
+I'm a Computer Science & Engineering student at **Daffodil International University** and an engineering intern at **CSE-Tech**. My core stack is **Java / Spring Boot on the backend and React on the frontend**, deployed on Linux servers I manage myself.
 
-```java
-public class Riyan implements Developer {
+<br/>
 
-    String name       = "G. M. Shahariyar Riyan";
-    String location   = "Bangladesh 🇧🇩";
-    String studying   = "B.Sc. in CSE @ Daffodil International University";
-    String internship = "CSE-Tech";
+## Currently
 
-    String[] buildingWith = { "Java", "Spring Boot", "React", "PostgreSQL", "Python" };
-    String[] currentlyExploring = { "Machine Learning", "PyTorch", "System Design", "DevOps" };
-
-    String mindset = "Ship it, measure it, make it better.";
-
-    public boolean isOpenTo(String opportunity) {
-        return opportunity.matches("(?i).*(freelance|internship|open[- ]source|collab).*");
-    }
-
-    public static void main(String[] args) {
-        new Riyan().code().learn().ship();   // repeat();
-    }
-}
+```text
+▸ Engineering intern at CSE-Tech
+▸ Shipping DIU Notes v2.0 — new features and a rebuilt UI
+▸ Growing Folio — portfolio platform for students of any university
+▸ Extending a production MCP server (Model Context Protocol) for AI tool integrations
+▸ Building LipiAI — Bangla OCR and Bijoy ⇄ Unicode document toolkit
+▸ Open to full-time roles, internships and freelance work
 ```
 
 <br/>
 
-<!-- ═══════════════════════════ FEATURED ═══════════════════════════ -->
-
-## 🚀 Featured Projects
+## Selected Work
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://diunotes.com/">DIU Notes</a></h3>
-      <p>A student-first platform to <b>share, discover and manage academic notes</b> — built so that no one at DIU has to hunt through group chats for study material again.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" />
-        <img src="https://img.shields.io/badge/Type-Web%20Platform-0ea5e9?style=flat-square" />
-      </p>
-      <a href="https://diunotes.com/"><b>🔗 Visit diunotes.com →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗂️ DIU Folio</h3>
-      <p>A portfolio / showcase platform for DIU students — a clean place to present projects, skills and achievements in one shareable link.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square" />
-        <img src="https://img.shields.io/badge/Type-Full--Stack-8b5cf6?style=flat-square" />
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DIU Notes](https://diunotes.com)
+**Academic notes platform · 7,000+ students · Live**
+
+Free platform where students upload, find and share course notes, with credit given to every uploader. Built so no student is stuck hunting through group chats before an exam.
+
+- Self-managed Ubuntu VPS backend (nginx, MySQL), separately hosted frontend
+- Search, dark mode, uploader attribution; v2.0 adds new features and a redesigned UI
+- Grown entirely through word of mouth — zero paid promotion
+
+</td>
+<td width="50%" valign="top">
+
+### [Folio](https://folio.gmriyan.me)
+**Student portfolio platform · Live**
+
+A single shareable link where any student can present projects, skills and achievements — open to every university, no verification gate.
+
+- Multiple selectable profile templates
+- Payment flow for premium templates in progress
+- Full-stack: Spring Boot API + React client
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### MCP Server
+**AI tool integration backend · Deployed on Render**
+
+A Model Context Protocol server that exposes business data and actions as tools AI assistants can call. Running in production and being extended with more advanced capabilities.
+
+</td>
+<td width="50%" valign="top">
+
+### [Proyojon — Supershop Management](https://github.com/riyan069/Project--SuperShop-Management)
+**Desktop POS & inventory system · Team lead**
+
+Led a five-person team (CSE315 Software Engineering) and owned the backend: inventory, billing and sales records for a retail supershop.
+
+- Java Swing, H2 embedded database
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LipiAI
+**Bangla document AI · In development**
+
+Toolkit for Bangla OCR and conversion between legacy Bijoy-encoded text and Unicode — a long-standing pain point for Bangladeshi offices and students.
+
+</td>
+<td width="50%" valign="top">
+
+### CampusNet
+**Campus network design · Cisco Packet Tracer**
+
+Full campus network for CSE322 Computer Networks Lab — VLAN segmentation, routing and core services across multiple buildings.
+
+</td>
+</tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
-
-## 🛠️ Tech Arsenal
+## Tech Stack
 
 <div align="center">
 
-| Layer | Tools |
-|:--|:--|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![REST](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Swing](https://img.shields.io/badge/Java%20Swing-5382A1?style=for-the-badge&logo=openjdk&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) |
-| **ML / AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) |
-| **DevOps & Tools** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,nodejs&theme=dark" alt="Backend" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,js,vue,html,css,bootstrap&theme=dark" alt="Frontend" />
+
+**Data**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="Databases" />
+
+**Infrastructure & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,cloudflare,git,github,vscode&theme=dark" alt="Infrastructure" />
+
+**Machine Learning**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="ML" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════ ACHIEVEMENTS ═══════════════════════════ -->
-
-## 🏆 Milestones
+## Recognition
 
 | | |
 |:--|:--|
-| 🥇 **DIU Take-Off Programming Contest** | Among the **highest solvers** in the preliminary round |
-| 🧠 **DIU AI Dev Fest 2026 — Datathon** | Brain CT-scan classification with **PyTorch + EfficientNet** — sparked a deeper interest in ML & AI |
-| 💼 **Internship @ CSE-Tech** | Applying classroom skills to real-world engineering work |
+| **DIU AI Dev Fest 2026 — Datathon** | Brain CT-scan classification using PyTorch and EfficientNet |
+| **Unlock the Algorithm Programming Contest** · DIU CPC, Summer 2025 | Finalist |
+| **Take-Off Programming Contest** · DIU, Fall 2024 | Finalist; among the highest solvers in the preliminary round |
 
 <br/>
 
-<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
-
-## 📊 GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=riyan069&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyan069&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com?user=riyan069&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=riyan069&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=riyan069&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=riyan069&bg_color=0d1117&color=8b949e&line=58a6ff&point=e6edf3&area=true&area_color=1f6feb&hide_border=true&custom_title=Contributions" alt="Contribution graph" width="100%" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════ WORKFLOW ═══════════════════════════ -->
+## Get in Touch
 
-## ⚙️ How I Work
-
-```mermaid
-flowchart LR
-    A[💡 Problem] --> B[🧩 Design schema & API]
-    B --> C[⚙️ Build with Spring Boot / React]
-    C --> D[🧪 Test & iterate]
-    D --> E[🚀 Deploy on Linux / Cloudflare]
-    E --> F[📈 Learn from users]
-    F --> A
-```
-
-<br/>
-
-<!-- ═══════════════════════════ GOALS ═══════════════════════════ -->
-
-## 🎯 2026 – 2027 Roadmap
-
-- [x] Launch **DIU Notes** for the DIU student community
-- [x] Compete in programming contests & a real ML datathon
-- [ ] Ship **DIU Folio** to production
-- [ ] Land first clients on **Upwork** and build a freelance track record
-- [ ] Go deeper into **ML/AI** — from classification models to deployed inference APIs
-- [ ] Contribute to open-source projects
-
-<br/>
-
-<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
-
-## 🤝 Let's Build Something
+I'm looking for **full-time roles and internships** in backend or full-stack engineering, and I take on **freelance projects** — web platforms, REST APIs, and MCP server integrations.
 
 <div align="center">
 
-<a href="mailto:gmshahariyarriyan69@gmail.com">
-  <img src="https://img.shields.io/badge/Email-gmshahariyarriyan69%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/riyan069">
-  <img src="https://img.shields.io/badge/GitHub-riyan069-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://diunotes.com/">
-  <img src="https://img.shields.io/badge/Project-DIU%20Notes-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="DIU Notes" />
-</a>
-
-<br/><br/>
-
-> 💬 *Ask me about* **Java · Spring Boot · React · PostgreSQL · competitive programming · getting started with ML**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:2c5364,50:203a43,100:0f2027&text=Always%20learning%2C%20building%2C%20improving&fontColor=ffffff&fontSize=18&fontAlignY=70" alt="footer" width="100%" />
+<a href="mailto:gmshahariyarriyan69@gmail.com"><img src="https://img.shields.io/badge/gmshahariyarriyan69@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://gmriyan.me"><img src="https://img.shields.io/badge/Portfolio-gmriyan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 </div>
